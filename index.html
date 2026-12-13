@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ТАМЫР — мәдени-танымдық журнал</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <a href="#" class="logo" data-cat="">ТАМЫР<small>Өткеннің өнегесі. Бүгіннің танымы</small></a>
+      <input id="search" type="search" placeholder="Тақырып бойынша іздеу" aria-label="Іздеу">
+      <button id="searchBtn">Іздеу</button>
+      <button id="addBtn" class="gold">Мақала қосу</button>
+    </div>
+    <nav id="nav"></nav>
+  </header>
+
+  <main>
+    <div id="home">
+      <section id="hero"></section>
+      <section class="duo">
+        <div class="word" id="word"></div>
+        <div class="fact" id="fact"></div>
+      </section>
+      <section><h2>Оқырман таңдауы</h2><div class="grid" id="popular"></div></section>
+    </div>
+
+    <section id="listing"><h2 id="listTitle"></h2><div class="grid" id="list"></div></section>
+
+    <section><h2>Бөлімдер</h2><div class="cats" id="cats"></div></section>
+
+    <section class="about">
+      <h2>Жоба туралы</h2>
+      <p>«ТАМЫР» — қазақтың тарихын, тілін, салт-дәстүрі мен өнерін бүгінгі оқырманға түсінікті тілмен жеткізетін авторлық журнал. Авторы — Арай. Мақсаты — ұлттық құндылықтарды жаңғыртып, жастардың мәдениетке қызығушылығын арттыру.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="sign">Ұлт мұрасын ұлықтаған — Арай</p>
+    <p>ТАМЫР — мәдени-танымдық авторлық медиа-жоба</p>
+    <p>© 2026 «ТАМЫР». Барлық құқықтар қорғалған.</p>
+  </footer>
+
+  <dialog id="reader"></dialog>
+
+  <dialog id="editor">
+    <form id="form">
+      <h2 id="formTitle">Жаңа мақала</h2>
+      <label>Мақаланың тақырыбы<input name="title" required></label>
+      <label>Қысқаша сипаттамасы<input name="desc" required></label>
+      <label>Толық мәтіні<textarea name="body" rows="7" required></textarea></label>
+      <label>Тақырыптық бөлімі<select name="cat"></select></label>
+      <label>Автордың аты<input name="author" required></label>
+      <label>Мақаланың суреті<input name="file" type="file" accept="image/*"></label>
+      <div class="actions">
+        <button class="gold" type="submit">Жариялау</button>
+        <button type="button" data-close>Бас тарту</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
